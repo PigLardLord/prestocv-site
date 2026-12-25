@@ -10,4 +10,6 @@ The home, support and privacy pages of PrestoCV, the free CV and resume maker fo
 - `privacy.html`: the privacy policy.
 - `source.html`: where the app's code is published, and under which licence.
 
+To put a change online: merge it, update `main`, then run `npm run deploy`, which runs the tests first. Merging alone does not change <https://prestocv.app>.
+
 The app's code lives in its own repository, <https://github.com/PigLardLord/PrestoCV>. "PrestoCV" and its icon are trademarks of Giovanni Trovato.

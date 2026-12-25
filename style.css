@@ -1,38 +1,22 @@
-:root {
-  --bg: #ffffff;
-  --text: #1c1c1e;
-  --muted: #5f6368;
-  --accent: #008575;
-  --rule: #e3e3e6;
-  --panel: #f4f7f6;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #111414;
-    --text: #f2f2f2;
-    --muted: #a5adab;
-    --accent: #00dac3;
-    --rule: #2a302f;
-    --panel: #1a201f;
-  }
-}
+/* The privacy and source pages: one sheet on the desk, as in home.css. */
+@font-face { font-family: Besley; src: url("fonts/besley.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+:root { color-scheme: light; --desk: #00DAC3; --paper: #FFFFFF; --ink: #0A403B; --soft: #3F6460; --mark: #FFCC00; --ear: clamp(3.25rem, 9vw, 5.5rem); }
+@media (prefers-color-scheme: dark) { :root { --desk: #0A302C; --paper: #F4F8F7; } }
 * { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-}
-main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-header { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
-header a { color: inherit; text-decoration: none; font-weight: 700; font-size: 20px; }
-.mark { width: 36px; height: 36px; border-radius: 9px; display: block; }
-h1 { font-size: 30px; line-height: 1.2; margin: 8px 0 4px; }
-h2 { font-size: 20px; margin: 32px 0 8px; }
-p, li { color: var(--text); }
-.muted { color: var(--muted); font-size: 15px; }
-a { color: var(--accent); }
-.panel { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; padding: 16px 18px; margin: 16px 0; }
-ul { padding-left: 22px; }
-footer { border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 16px; font-size: 14px; color: var(--muted); }
-footer a { margin-right: 16px; }
+html { -webkit-text-size-adjust: 100%; background: var(--desk); }
+body { margin: 0; color: var(--ink); font: 400 1.0625rem/1.6 Besley, "Bookman Old Style", "Roboto Slab", Rockwell, Georgia, serif; }
+main { --cut: calc(var(--ear) * .70711); position: relative; width: min(100% - 1.5rem, 50rem); margin: 1.5rem auto; padding: clamp(1.75rem, 5vw, 3.5rem) clamp(1.25rem, 6vw, 4rem) 3rem; background: linear-gradient(225deg, transparent calc(var(--cut) - .5px), var(--paper) calc(var(--cut) + .5px)); }
+main::before { content: ""; position: absolute; top: 0; right: 0; width: var(--ear); height: var(--ear); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 112 112'%3E%3ClinearGradient id='g' x1='.52' y1='.48' x2='.12' y2='.88'%3E%3Cstop stop-color='%2386D3C9'/%3E%3Cstop offset='.35' stop-color='%23B9ECE5'/%3E%3Cstop offset='1' stop-color='%23DDF7F3'/%3E%3C/linearGradient%3E%3Cpath d='M0 0 112 112H30C10 112 0 102 0 82Z' fill='url(%23g)'/%3E%3C/svg%3E") 0 0 / 100% 100%; }
+header { display: flex; align-items: center; gap: .75rem; margin-bottom: 2.5rem; }
+header a { color: inherit; text-decoration: none; font-weight: 800; }
+.mark { width: 2.25rem; height: 2.25rem; display: block; }
+h1 { font-weight: 900; font-size: clamp(2.5rem, 8vw, 4rem); line-height: .98; letter-spacing: -.045em; margin: 0 0 .5rem; }
+h2 { font-weight: 800; font-size: 1.4375rem; line-height: 1.15; letter-spacing: -.02em; border-top: 4px solid var(--ink); padding-top: .75rem; margin: 2.5rem 0 .5rem; }
+p { margin: .75rem 0; }
+.muted { color: var(--soft); font-size: .9375rem; }
+a { color: inherit; text-underline-offset: .2em; overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.panel { background: var(--mark); padding: 1rem 1.25rem; margin: 1.5rem 0; }
+ul { padding-left: 1.375rem; }
+footer { border-top: 1.5px solid var(--ink); margin-top: 3rem; padding-top: 1rem; font-size: .9375rem; }
+footer a { margin-right: 1rem; }

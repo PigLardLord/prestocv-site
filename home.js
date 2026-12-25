@@ -1,3 +1,16 @@
+// The CV slides onto the page and the clip holds it (home.css). On a phone, where most of the sheet is below the fold, it waits at the edge until half of it is in view.
+{
+  const cv = document.getElementById('cv'), box = cv.getBoundingClientRect();
+  if (box.top + box.height / 2 > innerHeight && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    cv.classList.add('wait');
+    const seen = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      cv.classList.remove('wait');
+      seen.disconnect();
+    }, { threshold: .5 });
+    seen.observe(cv);
+  }
+}
 // The taste of what comes next: each answer writes its line on the sheet, or leaves it out. The words are in the page.
 {
   const demo = document.getElementById('try'), lines = [...demo.querySelectorAll('.lines li')];

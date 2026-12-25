@@ -44,7 +44,7 @@ test('the support address answers in the language of the browser too, with a way
     assert.match(answer.headers.get('Vary'), /accept-language/i);
     const text = await answer.text();
     assert.match(text, new RegExp(`<html lang="${lang}`));
-    assert.match(text, /class="button" href="mailto:support@prestocv\.app\?/);
+    assert.match(text, /class="get" href="mailto:support@prestocv\.app\?/);
   }
   const own = await get('/fr/support.html', 'it');
   assert.equal(own.headers.get('Content-Language'), 'fr'); assert.equal(own.headers.get('Vary'), null);

@@ -1,0 +1,11 @@
+{
+  // The site on Cloudflare: the files of this folder as they are, and worker.js for "/", "/support.html" and the language addresses.
+  "name": "prestocv-site",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "binding": "ASSETS", "html_handling": "none", "run_worker_first": ["/", "/support.html"] },
+  "routes": [
+    { "pattern": "prestocv.app", "custom_domain": true },
+    { "pattern": "www.prestocv.app", "custom_domain": true }
+  ]
+}

@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://prestocv.app/</loc></url>
+  <url><loc>https://prestocv.app/en/</loc></url>
+  <url><loc>https://prestocv.app/de/</loc></url>
+  <url><loc>https://prestocv.app/es/</loc></url>
+  <url><loc>https://prestocv.app/fr/</loc></url>
   <url><loc>https://prestocv.app/it/</loc></url>
-  <url><loc>https://prestocv.app/support.html</loc></url>
+  <url><loc>https://prestocv.app/pt/</loc></url>
+  <url><loc>https://prestocv.app/en/support.html</loc></url>
+  <url><loc>https://prestocv.app/de/support.html</loc></url>
+  <url><loc>https://prestocv.app/es/support.html</loc></url>
+  <url><loc>https://prestocv.app/fr/support.html</loc></url>
+  <url><loc>https://prestocv.app/it/support.html</loc></url>
+  <url><loc>https://prestocv.app/pt/support.html</loc></url>
   <url><loc>https://prestocv.app/privacy.html</loc></url>
   <url><loc>https://prestocv.app/source.html</loc></url>
 </urlset>

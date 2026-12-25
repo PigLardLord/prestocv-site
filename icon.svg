@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="PrestoCV">
+  <rect width="1024" height="1024" rx="230" fill="#0a403b"/>
+  <path d="M266 190 H500 A110 110 0 0 1 610 300 V480 A110 110 0 0 1 500 590 H352 L232 690 L258 590 A110 110 0 0 1 156 480 V300 A110 110 0 0 1 266 190 Z" fill="#00dac3"/>
+  <path d="M476 262 H736 L852 378 V808 A56 56 0 0 1 796 864 H476 A56 56 0 0 1 420 808 V318 A56 56 0 0 1 476 262 Z" fill="#fff"/>
+  <path d="M736 262 L852 378 H772 A36 36 0 0 1 736 342 Z" fill="#b9ece5"/>
+  <g fill="#0a403b"><circle cx="506" cy="372" r="46"/><rect x="572" y="346" width="150" height="40" rx="20"/><rect x="476" y="514" width="130" height="34" rx="17"/><rect x="476" y="690" width="130" height="34" rx="17"/></g>
+  <g fill="#7fb8b1"><rect x="572" y="400" width="96" height="26" rx="13"/><rect x="476" y="462" width="320" height="16" rx="8"/><rect x="476" y="572" width="300" height="30" rx="15"/><rect x="476" y="622" width="250" height="30" rx="15"/><rect x="476" y="748" width="280" height="30" rx="15"/></g>
+  <path d="M846 168 Q846 262 940 262 Q846 262 846 356 Q846 262 752 262 Q846 262 846 168 Z" fill="#fc0" stroke="#fc0" stroke-width="24" stroke-linejoin="round"/>
+</svg>

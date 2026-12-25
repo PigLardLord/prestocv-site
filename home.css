@@ -25,10 +25,19 @@ a { color: var(--link); text-underline-offset: .18em; }
 .dark { background: var(--deep); color: #FFFFFF; }
 .dark a { color: #FFFFFF; }
 
-.bar { display: flex; align-items: center; gap: .625rem; min-height: 3.5rem; font-weight: 700; }
+.bar { display: flex; align-items: center; gap: 1.25rem; min-height: 3.5rem; }
 .bar img { width: 2rem; height: 2rem; }
-.bar span { margin-right: auto; }
-.bar a { display: inline-block; font-weight: 400; padding: .625rem 0; }
+.bar > a { padding: .625rem 0; text-decoration: none; }
+.bar > a:hover, .bar > a[aria-current] { text-decoration: underline; }
+.bar .brand { display: flex; align-items: center; gap: .625rem; margin-right: auto; font-weight: 700; }
+.bar nav { position: relative; }
+.bar summary { cursor: pointer; padding: .625rem 0; list-style: none; }
+.bar summary::-webkit-details-marker { display: none; }
+.bar summary::after { content: ""; display: inline-block; width: .4375rem; height: .4375rem; margin-left: .5rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-.1875rem) rotate(45deg); }
+.bar details[open] summary::after { transform: translateY(.0625rem) rotate(225deg); }
+.bar nav ul { position: absolute; right: 0; top: 100%; z-index: 2; min-width: 11rem; padding: .375rem 0; background: #FFFFFF; border-radius: 12px; box-shadow: 0 8px 28px rgba(6, 30, 26, .35); }
+.bar nav a { display: block; padding: .6875rem 1.125rem; color: #17211F; text-decoration: none; }
+.bar nav a:hover { background: #EAF4F2; }
 
 .hero { overflow: hidden; }
 .hero .wrap.two { display: grid; gap: 2rem; padding-top: 1.25rem; }
@@ -106,6 +115,10 @@ section { padding-block: 4rem; }
 .end .button { background: var(--deep); color: #FFFFFF; margin-top: 1.375rem; }
 .end .fine { color: var(--soft); }
 @media (prefers-color-scheme: dark) { .end .button { background: var(--voice); color: var(--deep-2); } }
+.help { padding-block: 2rem 3.5rem; }
+.fromapp p { color: var(--soft); margin-top: .75rem; max-width: 40rem; }
+.faq h3 { font-size: 1.125rem; }
+.faq p { margin-top: .25rem; }
 footer { border-top: 1px solid var(--edge); padding-block: 1.5rem 2.5rem; font-size: .9375rem; color: var(--soft); }
 footer p { margin-bottom: .75rem; }
 footer nav { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }

@@ -16,7 +16,7 @@ WORDS = {
 "it": dict(
   title="Curriculum in PDF gratis su iPhone e iPad | PrestoCV",
   description="Crea il curriculum dal telefono e invialo in PDF. Parti dal CV che hai già, da un esempio o da zero. Gratis, senza account né pubblicità.",
-  h1="Il tuo curriculum in PDF, dal telefono", lead="Gratis e senza registrarti. Parti dal CV che hai già, da un esempio o da zero.",
+  h1="Il tuo curriculum in PDF, dal telefono", lead="Gratis e <mark>senza registrarti</mark>. Parti dal CV che hai già, da un esempio o da zero.",
   get="Scarica gratis dall’App Store", needs="Per iPhone e iPad con iOS o iPadOS 26.5 o successivi.",
   cv_alt="Un CV di una pagina: Sara Fontana, operatrice socio-sanitaria a Bologna, con profilo, due esperienze, formazione, competenze e lingue.",
   credit="Questo CV usa il modello Compatto dell’app. Sara Fontana è una persona inventata.",
@@ -24,7 +24,7 @@ WORDS = {
   s1="Un PDF", s2="Un testo copiato e incollato", s3="Una copia stampata, scansionata con la fotocamera", s4="L’archivio dei tuoi dati di LinkedIn",
   models="Quattro modelli tra cui scegliere", models_p="Cambi caratteri e colori quando vuoi. I titoli delle sezioni seguono la lingua del CV.",
   compact="Compatto", professional="Professionale", modern="Moderno", minimal="Minimale",
-  each="Un CV per ogni annuncio", each_p="Duplicalo e cambia solo ciò che serve. Qui Sara ha cambiato titolo e profilo, il resto era già pronto.",
+  each="Un CV per ogni annuncio", each_p="Duplicalo e cambia solo ciò che serve. Qui Sara ha cambiato <mark>titolo, profilo e competenze</mark>. Il resto era già pronto.",
   v1="Per una residenza", v1_alt="Il CV di Sara con il titolo Operatrice socio-sanitaria e un profilo che parla di turni e di lavoro in squadra.",
   v2="Per l’assistenza a domicilio", v2_alt="Lo stesso CV con il titolo Assistente domiciliare e un profilo che parla di lavoro autonomo e di famiglie.",
   next="Cosa bolle in pentola", next_p="Il foglio c’è. Adesso prepariamo le domande: tu rispondi, e sul CV finisce la riga scritta bene. Prova.",
@@ -50,7 +50,7 @@ WORDS = {
 "en": dict(
   title="Make your CV as a PDF on iPhone, free | PrestoCV",
   description="Make your CV on your phone and send it as a PDF. Start from the CV you have, an example or a blank page. Free, with no account and no ads.",
-  h1="Your CV as a PDF, from your phone", lead="Free, with no sign-up. Start from the CV you already have, an example or a blank page.",
+  h1="Your CV as a PDF, from your phone", lead="Free, with <mark>no sign-up</mark>. Start from the CV you already have, an example or a blank page.",
   get="Get it free on the App Store", needs="For iPhone and iPad with iOS or iPadOS 26.5 or later.",
   cv_alt="A one-page CV: Emma Hartley, care assistant in Leeds, with a profile, two jobs, education, skills and languages.",
   credit="This CV uses the app’s Compact template. Emma Hartley is an invented person.",
@@ -58,7 +58,7 @@ WORDS = {
   s1="A PDF", s2="Text you copy and paste", s3="A printed copy, scanned with the camera", s4="Your LinkedIn data archive",
   models="Four templates to choose from", models_p="Change fonts and colours whenever you like. Section headings follow the language of your CV.",
   compact="Compact", professional="Professional", modern="Modern", minimal="Minimal",
-  each="One CV for each job", each_p="Duplicate it and change only what matters. Here Emma changed the title, the profile and the skills. The rest was ready.",
+  each="One CV for each job", each_p="Duplicate it and change only what matters. Here Emma changed <mark>the title, the profile and the skills</mark>. The rest was ready.",
   v1="For a care home", v1_alt="Emma’s CV with the title Care Assistant and a profile about shifts and teamwork.",
   v2="For home care", v2_alt="The same CV with the title Home Care Assistant and a profile about working alone and with families.",
   next="What’s cooking", next_p="The page is there. Now we are preparing the questions: you answer, and a well-written line lands on your CV. Try it.",
@@ -82,7 +82,6 @@ WORDS = {
   end="Have a CV to send?", end_p="Start from what you have.", computer="On a computer? Open prestocv.app on your phone.",
   help="Need help?", pages="Other pages", support="Support", privacy="Privacy", source="Source code", language="Language"),
 }
-WORDS["it"]["each_p"] = "Duplicalo e cambia solo ciò che serve. Qui Sara ha cambiato titolo, profilo e competenze. Il resto era già pronto."
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import words, support
 WORDS |= words.WORDS
@@ -112,62 +111,81 @@ def frame(lang, mode, file, words, main, script=""):
 {head}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="{root}icon.svg" type="image/svg+xml">
+<link rel="preload" href="{root}fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}home.css">
 {script}</head>
 <body>
-<header class="hero dark">
-<div class="wrap bar"><a class="brand" href="{other(lang, "")}"><img src="{root}icon.svg" alt="" width="32" height="32">PrestoCV</a><a href="{other(lang, "support.html")}"{" aria-current=" + chr(34) + "page" + chr(34) if file else ""}>{w["support"]}</a><nav aria-label="{w["language"]}"><details><summary>{NAMES[lang]}</summary><ul>{switch}</ul></details></nav></div>
-{main}<footer><div class="wrap"><p>{w["help"]} {MAIL}</p><nav aria-label="{w["pages"]}"><a href="{other(lang, "support.html")}">{w["support"]}</a><a href="{more("privacy.html")}">{w["privacy"]}</a><a href="{more("source.html")}">{w["source"]}</a></nav></div></footer>
+<header class="bar"><a class="brand" href="{other(lang, "")}"><img src="{root}icon.svg" alt="" width="32" height="32">PrestoCV</a><a href="{other(lang, "support.html")}"{" aria-current=" + chr(34) + "page" + chr(34) if file else ""}>{w["support"]}</a><nav aria-label="{w["language"]}"><details><summary>{NAMES[lang]}</summary><ul>{switch}</ul></details></nav></header>
+<main>
+{main}</main>
+<footer><p>{w["help"]} {MAIL}</p><nav aria-label="{w["pages"]}"><a href="{other(lang, "support.html")}">{w["support"]}</a><a href="{more("privacy.html")}">{w["privacy"]}</a><a href="{more("source.html")}">{w["source"]}</a></nav></footer>
 </body>
 </html>
 '''
 
+# The heights of the pictures sheet.py draws (the widths are 1400 for the CV and 600 for a template).
+HEIGHTS = {"cv": 1821, "compact": 793, "professional": 797, "modern": 800, "minimal": 790}
+# The paper clip in two parts: the wire that goes behind the sheet, and the one that lies on it.
+CLIP = {"back": '<path d="M22 12a9 9 0 0 0-9 9v40"/>', "front": '<path class="shade" d="M20 34v38a6 6 0 0 0 12 0V22"/><path d="M19 32v38a6 6 0 0 0 12 0V21a9 9 0 0 0-9-9"/><path class="light" d="M18.4 34v36a6.6 6.6 0 0 0 1.4 4M30.4 66V21a8.4 8.4 0 0 0-8.4-8.4"/>'}
+clip = lambda part: f'<svg class="clip {part}" viewBox="6 6 34 78" fill="none" aria-hidden="true">{CLIP[part]}</svg>'
+
 def page(lang, mode):
     w = WORDS[lang]; root = "" if mode == "preview" else "/"; nl = "\n"
-    figure = lambda d: f'<figure><img class="paper" src="{root}img/{lang}-{d}.webp" width="520" height="736" alt=""><figcaption>{w[d]}</figcaption></figure>'
+    get = f'<a class="get" href="{STORE[lang]}">{w["get"]}</a>'
+    figure = lambda d: f'<figure><div class="lying"><img src="{root}img/{lang}-{d}.webp" width="600" height="{HEIGHTS[d]}" alt="" loading="lazy"></div><figcaption>{w[d]}</figcaption></figure>'
     line = lambda n: f'<li class="yes" data-question="{w["q%d" % n]}"><span>{w["a%d" % n]}</span></li>'
-    step = lambda n: f'<li{" class=" + chr(34) + "done" + chr(34) if n == 1 else ""}><h3>{w["r%d" % n]}</h3><p class="state">{w["r%d_s" % n]}</p><p>{w["r%d_p" % n]}</p></li>'
-    version = lambda n: f'<figure><figcaption>{w["v%d" % n]}</figcaption><div class="paper marked"><img src="{root}img/{lang}-version-{n}.webp" width="1000" height="408" alt="{w["v%d_alt" % n]}"></div></figure>'
-    fact = lambda n: f'<li><strong>{w["y%d" % n]}</strong>{w["y%d_p" % n]}</li>'
-    return frame(lang, mode, "", w, f'''<div class="wrap two">
-<div class="words">
+    step = lambda n: f'<li><h3>{w["r%d" % n]}</h3><p>{w["r%d_p" % n]}</p><p class="state">{w["r%d_s" % n]}</p></li>'
+    version = lambda n: f'<figure><figcaption>{w["v%d" % n]}</figcaption><div class="marked"><img src="{root}img/{lang}-version-{n}.webp" width="1000" height="408" alt="{w["v%d_alt" % n]}" loading="lazy"></div></figure>'
+    fact = lambda n: f'<li><h3>{w["y%d" % n]}</h3><p>{w["y%d_p" % n]}</p></li>'
+    return frame(lang, mode, "", w, f'''<article class="page">
+<div class="top">
+<div class="say">
 <h1>{w["h1"]}</h1>
-<p class="lead">{w["lead"]}</p>
-<div class="get">
-<a class="button" href="{STORE[lang]}">{w["get"]}</a>
-<p class="fine">{w["needs"]}</p>
+<p class="big">{w["lead"]}</p>
+<p class="cta">{get}</p>
+<p class="small">{w["needs"]}</p>
 </div>
+<figure class="sample">
+<div class="lying" id="cv">{clip("back")}<img src="{root}img/{lang}-cv.webp" width="1400" height="{HEIGHTS["cv"]}" alt="{w["cv_alt"]}" fetchpriority="high">{clip("front")}</div>
+<figcaption>{w["credit"]}</figcaption>
+</figure>
 </div>
-<div class="sheet"><img src="{root}img/{lang}-cv.webp" width="1200" height="1112" alt="{w["cv_alt"]}"></div>
-</div>
-</header>
 
-<main>
-<section class="core wrap">
-<p class="credit">{w["credit"]}</p>
-<div class="piece">
-<div><h2>{w["bring"]}</h2><p>{w["bring_p"]}</p></div>
-<ul class="sources"><li>{w["s1"]}</li><li>{w["s2"]}</li><li>{w["s3"]}</li><li>{w["s4"]}</li></ul>
+<section>
+<h2>{w["bring"]}</h2>
+<div>
+<p class="big">{w["bring_p"]}</p>
+<ul class="from"><li>{w["s1"]}</li><li>{w["s2"]}</li><li>{w["s3"]}</li><li>{w["s4"]}</li></ul>
 </div>
-<div class="piece">
-<div><h2>{w["models"]}</h2><p>{w["models_p"]}</p></div>
-<div class="models">
+</section>
+
+<section>
+<h2>{w["models"]}</h2>
+<div>
+<p class="big">{w["models_p"]}</p>
+<div class="pile">
 {nl.join(map(figure, ("compact", "professional", "modern", "minimal")))}
 </div>
 </div>
-<div class="piece">
-<div><h2>{w["each"]}</h2><p>{w["each_p"]}</p></div>
+</section>
+
+<section>
+<h2>{w["each"]}</h2>
+<div>
+<p class="big">{w["each_p"]}</p>
 <div class="versions">
 {version(1)}
 {version(2)}
 </div>
 </div>
 </section>
+</article>
 
-<section class="next dark">
-<div class="wrap">
+<article class="page">
+<section>
 <h2>{w["next"]}</h2>
-<p>{w["next_p"]}</p>
+<div>
+<p class="big">{w["next_p"]}</p>
 <div class="try" id="try" data-start="{w["d_start"]}" data-yes="{w["d_yes"]}" data-no="{w["d_no"]}" data-kept="{w["d_kept"]}" data-none="{w["d_none"]}" data-again="{w["d_again"]}">
 <div class="voice">
 <p class="question" aria-live="polite">{w["q1"]}</p>
@@ -181,64 +199,62 @@ def page(lang, mode):
 </ul>
 <p class="said" aria-live="polite"></p>
 </div>
-<p class="fine drawn">{w["taste"]}</p>
 </div>
+<p class="small">{w["taste"]}</p>
+</div>
+</section>
 
-<div class="road">
+<section>
 <h2>{w["road"]}</h2>
-<ol>
+<div>
+<ol class="road">
 {nl.join(map(step, (1, 2, 3, 4)))}
 </ol>
-<p class="ask">{w["ask"].format(mail=MAIL)}</p>
-</div>
+<p class="small">{w["ask"].format(mail=MAIL)}</p>
 </div>
 </section>
 
-<section class="yours">
-<div class="wrap">
+<section>
 <h2>{w["yours"]}</h2>
-<ul>
+<ul class="facts">
 {nl.join(map(fact, (1, 2, 3, 4)))}
 </ul>
-</div>
 </section>
 
-<section class="end wrap">
+<section>
 <h2>{w["end"]}</h2>
-<p class="lead">{w["end_p"]}</p>
-<a class="button" href="{STORE[lang]}">{w["get"]}</a>
-<p class="fine">{w["computer"]}</p>
+<div>
+<p class="big">{w["end_p"]}</p>
+<p class="cta">{get}</p>
+<p class="small">{w["computer"]}</p>
+</div>
 </section>
-</main>
+</article>
 ''', f'<script src="{root}home.js" defer></script>\n')
 
 def help_page(lang, mode):
     w = support.WORDS[lang]; mail = f'mailto:support@prestocv.app?subject={quote(w["subject"])}&amp;body={quote(w["body"].replace(chr(10), chr(13) + chr(10)))}'
     answers = "\n".join(f"<li><h3>{q}</h3><p>{a}</p></li>" for q, a in w["faqs"])
-    return frame(lang, mode, "support.html", w, f'''<div class="wrap help">
+    return frame(lang, mode, "support.html", w, f'''<article class="page">
+<div class="say">
 <h1>{w["h1"]}</h1>
-<p class="lead">{w["lead"]}</p>
-<div class="get">
-<a class="button" href="{mail}">{w["button"]}</a>
-<p class="fine">{w["fine"].format(mail=MAIL)}</p>
+<p class="big">{w["lead"]}</p>
+<p class="cta"><a class="get" href="{mail}">{w["button"]}</a></p>
+<p class="small">{w["fine"].format(mail=MAIL)}</p>
 </div>
-</div>
-</header>
 
-<main>
-<section class="wrap fromapp">
+<section>
 <h2>{w["app"]}</h2>
-<p>{w["app_p"]}</p>
+<div><p class="big">{w["app_p"]}</p></div>
 </section>
-<section class="yours">
-<div class="wrap">
+
+<section>
 <h2>{w["faq"]}</h2>
 <ul class="faq">
 {answers}
 </ul>
-</div>
 </section>
-</main>
+</article>
 ''')
 
 class Check(HTMLParser):

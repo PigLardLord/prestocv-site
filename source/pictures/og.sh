@@ -1,6 +1,6 @@
 #!/bin/bash
 # og.sh <site folder>: the 1200x630 picture a shared link shows, per language (snap Firefox: no profile under /tmp).
-set -e; cd "$(dirname "$0")"; site=$(realpath "$1"); t="$PWD/og-tmp"; trap 'rm -rf "$t"' EXIT; mkdir -p "$t/ff"; cp -r "$site/img" "$site/icon.svg" "$t/"
+set -e; site=$(realpath "$1"); cd "$(dirname "$0")"; t="$PWD/og-tmp"; trap 'rm -rf "$t"' EXIT; mkdir -p "$t/ff"; cp -r "$site/img" "$site/fonts" "$site/icon.svg" "$t/"
 make() {
   sed "s|@H1@|$2|; s|@P@|$3|; s|@L@|$1|" og.html > "$t/og.html"
   timeout 60 firefox --headless --no-remote --profile "$t/ff" --window-size=1200,630 --screenshot "$t/og-$1.png" "file://$t/og.html" >/dev/null 2>&1

@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "language": "es",
+ "person": {
+  "name": "Lucía Navarro",
+  "professionalTitle": "Gerocultora",
+  "email": "lucia.navarro@example.com",
+  "location": "Zaragoza"
+ },
+ "sections": [
+  {
+   "kind": "summary",
+   "text": "Gerocultora con 5 años de experiencia en residencia y a domicilio. Trabajo por turnos, también de noche, y me coordino con el equipo de enfermería. Respeto la dignidad de cada persona."
+  },
+  {
+   "kind": "experience",
+   "items": [
+    {
+     "role": "Gerocultora",
+     "company": "Residencia Valdelira",
+     "location": "Zaragoza",
+     "period": {
+      "start": {
+       "year": 2023,
+       "month": 3
+      },
+      "end": "present"
+     },
+     "description": "Aseo, vestido y levantamiento de los residentes, según el plan de cuidados.\nMovilización con grúa y cambios posturales programados.\nRelevo de turno y comunicación de incidencias al equipo de enfermería."
+    },
+    {
+     "role": "Auxiliar de ayuda a domicilio",
+     "company": "Cuidados Nerbea",
+     "location": "Zaragoza",
+     "period": {
+      "start": {
+       "year": 2021,
+       "month": 9
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2023,
+       "month": 2
+      }
+     },
+     "description": "Atención a personas mayores en su casa: aseo, comidas y desplazamientos.\nTrato diario con las familias y coordinación con la responsable del servicio."
+    }
+   ]
+  },
+  {
+   "kind": "education",
+   "items": [
+    {
+     "degree": "Técnica en Atención a Personas en Situación de Dependencia",
+     "school": "Centro de Formación Valdelira",
+     "period": {
+      "start": {
+       "year": 2019
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2021
+      }
+     }
+    }
+   ]
+  },
+  {
+   "kind": "skills",
+   "items": [
+    {
+     "name": "Grúa y ayudas para las transferencias"
+    },
+    {
+     "name": "Prevención de úlceras por presión"
+    },
+    {
+     "name": "Alimentación de personas con disfagia"
+    },
+    {
+     "name": "Registro de cuidados"
+    },
+    {
+     "name": "Carné de conducir B"
+    }
+   ]
+  },
+  {
+   "kind": "languages",
+   "items": [
+    {
+     "language": "Español",
+     "level": "native"
+    },
+    {
+     "language": "Francés",
+     "level": "b1"
+    }
+   ]
+  }
+ ]
+}

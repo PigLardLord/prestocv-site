@@ -1,2 +1,13 @@
 node_modules
 .wrangler
+# Written by `npm run build`.
+/index.html
+/support.html
+/de/
+/en/
+/es/
+/fr/
+/it/
+/pt/
+__pycache__
+.build

@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "language": "de",
+ "person": {
+  "name": "Lena Brandt",
+  "professionalTitle": "Pflegehelferin, ambulante Pflege",
+  "email": "lena.brandt@example.com",
+  "location": "Kassel"
+ },
+ "sections": [
+  {
+   "kind": "summary",
+   "text": "Pflegehelferin mit 5 Jahren Berufserfahrung. Bei Hausbesuchen arbeite ich selbstständig und halte Kontakt zu den Angehörigen. Eigenes Auto, im ganzen Stadtgebiet einsetzbar."
+  },
+  {
+   "kind": "experience",
+   "items": [
+    {
+     "role": "Pflegehelferin",
+     "company": "Seniorenzentrum Erlenried",
+     "location": "Kassel",
+     "period": {
+      "start": {
+       "year": 2023,
+       "month": 3
+      },
+      "end": "present"
+     },
+     "description": "Körperpflege, Ankleiden und Hilfe beim Aufstehen nach Pflegeplan.\nMobilisation mit dem Patientenlifter und geplante Positionswechsel.\nÜbergaben und Meldung von Veränderungen im Befinden."
+    },
+    {
+     "role": "Pflegehelferin im ambulanten Dienst",
+     "company": "Pflegedienst Talmora",
+     "location": "Kassel",
+     "period": {
+      "start": {
+       "year": 2021,
+       "month": 9
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2023,
+       "month": 2
+      }
+     },
+     "description": "Hilfe für ältere Menschen zu Hause: Körperpflege, Mahlzeiten und Begleitung außer Haus.\nTäglicher Kontakt mit Angehörigen und Pflegefachkräften."
+    }
+   ]
+  },
+  {
+   "kind": "education",
+   "items": [
+    {
+     "degree": "Ausbildung zur staatlich anerkannten Altenpflegehelferin",
+     "school": "Pflegeschule Erlenried",
+     "period": {
+      "start": {
+       "year": 2020
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2021
+      }
+     }
+    }
+   ]
+  },
+  {
+   "kind": "skills",
+   "items": [
+    {
+     "name": "Ambulante Pflege"
+    },
+    {
+     "name": "Führerschein Klasse B, eigenes Auto"
+    },
+    {
+     "name": "Umgang mit Angehörigen"
+    },
+    {
+     "name": "Zubereitung von Mahlzeiten"
+    },
+    {
+     "name": "Patientenlifter und Transferhilfen"
+    }
+   ]
+  },
+  {
+   "kind": "languages",
+   "items": [
+    {
+     "language": "Deutsch",
+     "level": "native"
+    },
+    {
+     "language": "Englisch",
+     "level": "b1"
+    }
+   ]
+  }
+ ]
+}

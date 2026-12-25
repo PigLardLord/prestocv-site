@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "person": {
+  "name": "Julie Marchal",
+  "professionalTitle": "Aide-soignante à domicile",
+  "email": "julie.marchal@example.com",
+  "location": "Dijon"
+ },
+ "sections": [
+  {
+   "kind": "summary",
+   "text": "Aide-soignante avec 5 ans d’expérience. Habituée à intervenir seule à domicile et à échanger avec les familles. Permis B, véhiculée et disponible dans toute l’agglomération."
+  },
+  {
+   "kind": "experience",
+   "items": [
+    {
+     "role": "Aide-soignante",
+     "company": "EHPAD Les Orvalles",
+     "location": "Dijon",
+     "period": {
+      "start": {
+       "year": 2023,
+       "month": 3
+      },
+      "end": "present"
+     },
+     "description": "Toilette, habillage et lever des résidents, selon le projet de soins.\nTransferts à l’aide d’un lève-personne et changements de position programmés.\nTransmissions et signalement des changements observés."
+    },
+    {
+     "role": "Aide-soignante à domicile",
+     "company": "SSIAD Valombrine",
+     "location": "Dijon",
+     "period": {
+      "start": {
+       "year": 2021,
+       "month": 9
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2023,
+       "month": 2
+      }
+     },
+     "description": "Soins d’hygiène, aide aux repas et aux déplacements chez des personnes âgées.\nContact quotidien avec les familles et l’infirmière coordinatrice."
+    }
+   ]
+  },
+  {
+   "kind": "education",
+   "items": [
+    {
+     "degree": "Diplôme d’État d’aide-soignant (DEAS)",
+     "school": "IFAS Valombrine",
+     "period": {
+      "start": {
+       "year": 2020
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2021
+      }
+     }
+    }
+   ]
+  },
+  {
+   "kind": "skills",
+   "items": [
+    {
+     "name": "Soins à domicile"
+    },
+    {
+     "name": "Permis B et véhicule"
+    },
+    {
+     "name": "Relation avec les familles"
+    },
+    {
+     "name": "Préparation des repas"
+    },
+    {
+     "name": "Lève-personne et aides aux transferts"
+    }
+   ]
+  },
+  {
+   "kind": "languages",
+   "items": [
+    {
+     "language": "Français",
+     "level": "native"
+    },
+    {
+     "language": "Espagnol",
+     "level": "b1"
+    }
+   ]
+  }
+ ]
+}

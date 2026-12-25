@@ -1,0 +1,104 @@
+{
+ "schemaVersion": 1,
+ "language": "pt",
+ "person": {
+  "name": "Larissa Moreira",
+  "professionalTitle": "Cuidadora de idosos",
+  "email": "larissa.moreira@example.com",
+  "location": "Curitiba"
+ },
+ "sections": [
+  {
+   "kind": "summary",
+   "text": "Cuidadora com 5 anos de experiência em residencial para idosos e em domicílio. Faço plantões, inclusive à noite, em parceria com a enfermagem. Respeito a dignidade de cada pessoa."
+  },
+  {
+   "kind": "experience",
+   "items": [
+    {
+     "role": "Cuidadora de idosos",
+     "company": "Residencial Ipeluna",
+     "location": "Curitiba",
+     "period": {
+      "start": {
+       "year": 2023,
+       "month": 3
+      },
+      "end": "present"
+     },
+     "description": "Higiene, troca de roupa e apoio para levantar, conforme o plano de cuidados.\nTransferências com guincho e mudanças de decúbito programadas.\nPassagem de plantão e comunicação das mudanças observadas."
+    },
+    {
+     "role": "Cuidadora de idosos em domicílio",
+     "company": "Lumara Cuidadores",
+     "location": "Curitiba",
+     "period": {
+      "start": {
+       "year": 2021,
+       "month": 9
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2023,
+       "month": 2
+      }
+     },
+     "description": "Cuidado de pessoas idosas em casa: higiene, refeições e deslocamentos.\nContato diário com as famílias e com a equipe de enfermagem."
+    }
+   ]
+  },
+  {
+   "kind": "education",
+   "items": [
+    {
+     "degree": "Curso de Cuidador de Idosos",
+     "school": "Escola Lumara",
+     "period": {
+      "start": {
+       "year": 2021,
+       "month": 2
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2021,
+       "month": 7
+      }
+     }
+    }
+   ]
+  },
+  {
+   "kind": "skills",
+   "items": [
+    {
+     "name": "Uso de guincho nas transferências"
+    },
+    {
+     "name": "Prevenção de lesões por pressão"
+    },
+    {
+     "name": "Auxílio na alimentação de pessoas com disfagia"
+    },
+    {
+     "name": "Registro de cuidados"
+    },
+    {
+     "name": "CNH categoria B"
+    }
+   ]
+  },
+  {
+   "kind": "languages",
+   "items": [
+    {
+     "language": "Português",
+     "level": "native"
+    },
+    {
+     "language": "Espanhol",
+     "level": "b1"
+    }
+   ]
+  }
+ ]
+}

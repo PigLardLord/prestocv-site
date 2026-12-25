@@ -1,0 +1,81 @@
+"""The support page's words in each language. The names in quotes are the app's own button names (Localizable.xcstrings)."""
+REFUND = '<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>'
+WORDS = {
+"en": dict(title="Support | PrestoCV", description="Write to PrestoCV support, or find a quick answer: where your CVs are, how to get a PDF, how to bring in a CV.",
+  h1="Need a hand?", lead="Write to us. The person who made the app reads and answers.", button="Write to Support", fine="Or write to {mail}.",
+  subject="PrestoCV support", body="What happened:\n\n\nWhat I was doing:\n\n\niPhone or iPad, and iOS version:\n",
+  app="It’s easier from the app", app_p="Open Settings and tap “Contact support”. With “Write with the file attached”, a small technical file comes along, without the content of your CVs.",
+  faq="Quick answers", faqs=[
+  ("Where are my CVs saved?", "Only on your device, inside the app. They are not uploaded anywhere. Your device backups can include them, like the data of any app."),
+  ("Do I have to save my changes?", "No. PrestoCV saves a moment after you stop typing, and when you leave the editor or the app. If a change can’t be saved, the app tells you and keeps it in the editor."),
+  ("How do I get a PDF?", "In the list of your CVs, tap “Export PDF”, or open a CV and tap the share button at the top. Choose a template, then tap “Send or save PDF”."),
+  ("Can I bring in a CV I already have?", "Yes. Tap +, then “Paste or import a CV”. You can paste its text, choose a PDF, scan a printed copy or choose the data archive you download from LinkedIn."),
+  ("The app read my CV wrongly. What can I do?", "Correct the fields that are wrong, or paste the text of your CV instead. If it still reads badly, write to us. Your CV is attached only if you choose to."),
+  ("Which languages can I use?", "English, German, Spanish, French, Italian and Portuguese. A CV’s headings follow the language it is written in, and you can change it before exporting."),
+  ("How do I get a refund for a tip?", "Apple handles the payments. Ask for the refund at " + REFUND + ".")]),
+"it": dict(title="Assistenza | PrestoCV", description="Scrivi all’assistenza di PrestoCV o trova subito la risposta: dove sono i CV, come avere il PDF, come portare dentro un CV.",
+  h1="Serve una mano?", lead="Scrivici. Legge e risponde chi ha fatto l’app.", button="Scrivi all’assistenza", fine="Oppure scrivi a {mail}.",
+  subject="Assistenza PrestoCV", body="Cosa è successo:\n\n\nCosa stavo facendo:\n\n\niPhone o iPad, e versione di iOS:\n",
+  app="Dall’app è più semplice", app_p="Apri Impostazioni e tocca «Contatta l’assistenza». Con «Scrivi con il file allegato» arriva anche un piccolo file tecnico, senza il contenuto dei tuoi CV.",
+  faq="Risposte veloci", faqs=[
+  ("Dove sono salvati i miei CV?", "Solo sul tuo dispositivo, dentro l’app. Non vengono caricati da nessuna parte. I backup del dispositivo possono includerli, come i dati di ogni app."),
+  ("Devo salvare le modifiche?", "No. PrestoCV salva un attimo dopo che smetti di scrivere, e quando esci dall’editor o dall’app. Se una modifica non si può salvare, l’app te lo dice e la tiene nell’editor."),
+  ("Come ottengo il PDF?", "Nella lista dei CV tocca «Esporta PDF», oppure apri un CV e tocca il pulsante di condivisione in alto. Scegli un modello e tocca «Invia o salva il PDF»."),
+  ("Posso portare dentro un CV che ho già?", "Sì. Tocca + e poi «Incolla o importa un CV». Puoi incollare il testo, scegliere un PDF, scansionare una copia stampata o scegliere l’archivio dei dati che scarichi da LinkedIn."),
+  ("L’app ha letto male il mio CV. Che faccio?", "Correggi i campi sbagliati, oppure incolla il testo del CV. Se legge ancora male, scrivici. Il tuo CV viene allegato solo se lo scegli tu."),
+  ("Quali lingue posso usare?", "Italiano, inglese, tedesco, spagnolo, francese e portoghese. I titoli del CV seguono la lingua in cui è scritto, e puoi cambiarla prima di esportare."),
+  ("Come chiedo il rimborso di una mancia?", "I pagamenti li gestisce Apple. Chiedi il rimborso su " + REFUND + ".")]),
+"de": dict(title="Support | PrestoCV", description="Schreiben Sie dem PrestoCV-Support. Oder erfahren Sie hier, wo Ihre Lebensläufe gespeichert sind, wie Sie ein PDF erstellen und wie Sie einen Lebenslauf importieren.",
+  h1="Brauchen Sie Hilfe?", lead="Schreiben Sie uns. Wer die App entwickelt hat, liest Ihre Nachricht und antwortet Ihnen.", button="An den Support schreiben", fine="Oder schreiben Sie an {mail}.",
+  subject="PrestoCV-Support", body="Was passiert ist:\n\n\nWas ich in dem Moment gemacht habe:\n\n\niPhone oder iPad und iOS-Version:\n",
+  app="Direkt in der App geht es einfacher", app_p="Öffnen Sie die Einstellungen und tippen Sie auf „Support kontaktieren“. Wenn Sie „Mit der Datei im Anhang schreiben“ wählen, geht eine kleine technische Datei mit, ohne den Inhalt Ihrer Lebensläufe.",
+  faq="Schnelle Antworten", faqs=[
+  ("Wo sind meine Lebensläufe gespeichert?", "Nur auf Ihrem Gerät, in der App. Sie werden nirgendwo hochgeladen. Wie andere App-Daten können auch Ihre Lebensläufe im Backup Ihres Geräts enthalten sein."),
+  ("Muss ich Änderungen speichern?", "Nein. PrestoCV speichert kurz nach dem Tippen und wenn Sie den Editor oder die App verlassen. Lässt sich eine Änderung nicht speichern, meldet die App das und behält sie im Editor."),
+  ("Wie bekomme ich das PDF?", "Tippen Sie in der Liste Ihrer Lebensläufe auf „PDF exportieren“, oder öffnen Sie einen Lebenslauf und tippen Sie oben auf die Teilen-Taste. Wählen Sie eine Vorlage und tippen Sie auf „PDF senden oder speichern“."),
+  ("Kann ich einen vorhandenen Lebenslauf importieren?", "Ja. Tippen Sie auf + und dann auf „Lebenslauf einfügen oder importieren“. Sie können den Text einfügen, ein PDF wählen, einen Ausdruck scannen oder das Datenarchiv wählen, das Sie bei LinkedIn herunterladen."),
+  ("Die App hat meinen Lebenslauf falsch gelesen. Was nun?", "Korrigieren Sie die falschen Angaben oder fügen Sie den Text Ihres Lebenslaufs ein. Klappt es immer noch nicht, schreiben Sie uns. Ihr Lebenslauf wird nur angehängt, wenn Sie das möchten."),
+  ("Welche Sprachen gibt es?", "Deutsch, Englisch, Spanisch, Französisch, Italienisch und Portugiesisch. Die Überschriften erscheinen in der Sprache Ihres Lebenslaufs. Vor dem Export können Sie die Sprache ändern."),
+  ("Wie bekomme ich ein Trinkgeld erstattet?", "Die Zahlungen laufen über Apple. Beantragen Sie die Erstattung auf " + REFUND + ".")]),
+"fr": dict(title="Assistance | PrestoCV", description="Écrivez à l’assistance de PrestoCV ou trouvez vite une réponse : où sont vos CV, comment obtenir le PDF, comment importer un CV.",
+  h1="Besoin d’un coup de main ?", lead="Écrivez-nous. La personne qui a créé l’app lit vos messages et vous répond.", button="Écrire à l’assistance", fine="Ou écrivez à {mail}.",
+  subject="Assistance PrestoCV", body="Ce qui s’est passé :\n\n\nCe que je faisais :\n\n\niPhone ou iPad, et version d’iOS :\n",
+  app="C’est plus simple depuis l’app", app_p="Dans les réglages de l’app, touchez « Contacter l’assistance ». Si vous choisissez « Écrire avec le fichier joint », l’app joint un petit fichier technique, sans le contenu de vos CV.",
+  faq="Réponses rapides", faqs=[
+  ("Où sont enregistrés mes CV ?", "Seulement sur votre appareil, dans l’app. Ils ne sont envoyés nulle part. Les sauvegardes de votre appareil peuvent inclure vos CV, comme les données des autres apps."),
+  ("Dois-je enregistrer mes modifications ?", "Non. PrestoCV enregistre vos modifications peu après la fin de la saisie, et quand vous quittez l’éditeur ou l’app. S’il n’y arrive pas, l’app vous prévient et les garde dans l’éditeur."),
+  ("Comment obtenir le PDF ?", "Dans la liste de vos CV, touchez « Exporter en PDF », ou ouvrez un CV et touchez le bouton de partage en haut. Choisissez un modèle, puis touchez « Envoyer ou enregistrer le PDF »."),
+  ("Puis-je importer un CV que j’ai déjà ?", "Oui. Touchez +, puis « Coller ou importer un CV ». Vous pouvez coller son texte, choisir un PDF, numériser une copie imprimée ou choisir l’archive de données que vous téléchargez depuis LinkedIn."),
+  ("L’app a mal lu mon CV. Que faire ?", "Corrigez les informations incorrectes ou collez directement le texte de votre CV. Si l’app lit toujours mal votre CV, écrivez-nous. Votre CV n’est joint que si vous le souhaitez."),
+  ("Quelles langues puis-je utiliser ?", "Français, anglais, allemand, espagnol, italien et portugais. Les titres des rubriques s’affichent dans la langue de votre CV. Vous pouvez changer de langue avant d’exporter."),
+  ("Comment me faire rembourser un pourboire ?", "Les paiements sont gérés par Apple. Demandez le remboursement sur " + REFUND + ".")]),
+"es": dict(title="Soporte | PrestoCV", description="Escribe al soporte de PrestoCV o encuentra una respuesta rápida: dónde están tus CV, cómo obtener el PDF, cómo importar un CV.",
+  h1="¿Necesitas ayuda?", lead="Escríbenos. Quien creó la app lee tu mensaje y te responde.", button="Escribir a soporte", fine="O escribe a {mail}.",
+  subject="Soporte de PrestoCV", body="Qué pasó:\n\n\nQué estaba haciendo:\n\n\niPhone o iPad y versión de iOS:\n",
+  app="Desde la app es más fácil", app_p="Abre Ajustes en la app y toca «Contactar con soporte». Con «Escribir con el archivo adjunto» se añade un pequeño archivo técnico, sin el contenido de tus CV.",
+  faq="Respuestas rápidas", faqs=[
+  ("¿Dónde se guardan mis CV?", "Solo en tu dispositivo, dentro de la app. No se suben a ningún sitio. Las copias de seguridad del dispositivo pueden incluirlos, como los datos de cualquier app."),
+  ("¿Tengo que guardar los cambios?", "No. PrestoCV guarda los cambios poco después de que dejes de escribir y al salir del editor o de la app. Si no se puede guardar un cambio, la app te avisa y lo mantiene en el editor."),
+  ("¿Cómo obtengo el PDF?", "En tu lista de CV, toca «Exportar PDF». También puedes abrir un CV y tocar el botón de compartir que está arriba. Elige una plantilla y toca «Enviar o guardar PDF»."),
+  ("¿Puedo importar un CV que ya tengo?", "Sí. Toca + y luego «Pega o importa un CV». Puedes pegar su texto, elegir un PDF, escanear una copia impresa o elegir el archivo de datos que descargas de LinkedIn."),
+  ("La app ha leído mal mi CV. ¿Qué hago?", "Corrige los datos que estén mal o pega el texto de tu CV. Si el problema continúa, escríbenos. Tu CV solo se adjunta si tú lo decides."),
+  ("¿Qué idiomas puedo usar?", "Español, inglés, alemán, francés, italiano y portugués. Los títulos de las secciones aparecen en el mismo idioma que tu CV. Puedes cambiar el idioma antes de exportarlo."),
+  ("¿Cómo pido el reembolso de una propina?", "Los pagos los gestiona Apple. Pide el reembolso en " + REFUND + ".")]),
+"pt": dict(title="Suporte | PrestoCV", description="Escreva para o suporte do PrestoCV ou encontre uma resposta rápida: onde ficam seus CVs, como obter o PDF, como importar um CV.",
+  h1="Precisa de ajuda?", lead="Escreva para nós. Quem criou o app lê e responde.", button="Escrever para o suporte", fine="Ou escreva para {mail}.",
+  subject="Suporte do PrestoCV", body="O que aconteceu:\n\n\nO que eu estava fazendo:\n\n\nAparelho (iPhone ou iPad) e versão do iOS:\n",
+  app="Pelo app é mais fácil", app_p="Abra os Ajustes do app e toque em “Contatar o suporte”. Se você escolher “Escrever com o arquivo anexado”, o e-mail vai incluir um pequeno arquivo técnico, sem o conteúdo dos seus CVs.",
+  faq="Respostas rápidas", faqs=[
+  ("Onde meus CVs ficam salvos?", "Só no seu aparelho, dentro do app. Eles não são enviados para lugar nenhum. Os backups do aparelho podem incluí-los, como os dados de qualquer app."),
+  ("Preciso salvar as alterações?", "Não. O PrestoCV salva as alterações logo depois que você para de digitar e quando você sai do editor ou do app. Se não conseguir salvar uma alteração, o app avisa e a mantém no editor."),
+  ("Como obtenho o PDF?", "Na lista de CVs, toque em “Exportar PDF” ou abra um CV e toque no botão de compartilhar no topo da tela. Escolha um modelo e toque em “Enviar ou salvar PDF”."),
+  ("Posso importar um CV que já tenho?", "Sim. Toque em + e depois em “Colar ou importar um CV”. Você pode colar o texto, escolher um PDF, digitalizar uma cópia impressa ou escolher o arquivo de dados que baixa do LinkedIn."),
+  ("O app leu meu CV errado. O que eu faço?", "Corrija os campos errados ou cole o texto do seu CV. Se o app continuar lendo algo errado, escreva para nós. Seu CV só é anexado se você quiser."),
+  ("Quais idiomas posso usar?", "Português, inglês, alemão, espanhol, francês e italiano. Os títulos do CV aparecem no idioma em que ele está escrito, e você pode mudar isso antes de exportar."),
+  ("Como peço o reembolso de uma gorjeta?", "A Apple processa os pagamentos. Peça o reembolso em " + REFUND + ".")]),
+}
+N = "\u00a0"
+def tight(v):
+    if isinstance(v, str): return v if v.startswith("Les paiements") else v.replace(" ?", N + "?").replace(" :", N + ":").replace("« ", "«" + N).replace(" »", N + "»")
+    return [tuple(map(tight, x)) for x in v]
+WORDS["fr"] = {k: tight(v) for k, v in WORDS["fr"].items()}

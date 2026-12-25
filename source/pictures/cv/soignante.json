@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "language": "fr",
+ "person": {
+  "name": "Julie Marchal",
+  "professionalTitle": "Aide-soignante (DEAS)",
+  "email": "julie.marchal@example.com",
+  "location": "Dijon"
+ },
+ "sections": [
+  {
+   "kind": "summary",
+   "text": "Aide-soignante avec 5 ans d’expérience en EHPAD et à domicile. Habituée à travailler de jour comme de nuit avec l’équipe infirmière. Attentive à la dignité de chaque résident."
+  },
+  {
+   "kind": "experience",
+   "items": [
+    {
+     "role": "Aide-soignante",
+     "company": "EHPAD Les Orvalles",
+     "location": "Dijon",
+     "period": {
+      "start": {
+       "year": 2023,
+       "month": 3
+      },
+      "end": "present"
+     },
+     "description": "Toilette, habillage et lever des résidents, selon le projet de soins.\nTransferts à l’aide d’un lève-personne et changements de position programmés.\nTransmissions et signalement des changements observés."
+    },
+    {
+     "role": "Aide-soignante à domicile",
+     "company": "SSIAD Valombrine",
+     "location": "Dijon",
+     "period": {
+      "start": {
+       "year": 2021,
+       "month": 9
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2023,
+       "month": 2
+      }
+     },
+     "description": "Soins d’hygiène, aide aux repas et aux déplacements chez des personnes âgées.\nContact quotidien avec les familles et l’infirmière coordinatrice."
+    }
+   ]
+  },
+  {
+   "kind": "education",
+   "items": [
+    {
+     "degree": "Diplôme d’État d’aide-soignant (DEAS)",
+     "school": "IFAS Valombrine",
+     "period": {
+      "start": {
+       "year": 2020
+      },
+      "end": "date",
+      "endDate": {
+       "year": 2021
+      }
+     }
+    }
+   ]
+  },
+  {
+   "kind": "skills",
+   "items": [
+    {
+     "name": "Lève-personne et aides aux transferts"
+    },
+    {
+     "name": "Prévention des escarres"
+    },
+    {
+     "name": "Aide aux repas en cas de dysphagie"
+    },
+    {
+     "name": "Transmissions écrites"
+    },
+    {
+     "name": "Permis B"
+    }
+   ]
+  },
+  {
+   "kind": "languages",
+   "items": [
+    {
+     "language": "Français",
+     "level": "native"
+    },
+    {
+     "language": "Espagnol",
+     "level": "b1"
+    }
+   ]
+  }
+ ]
+}
